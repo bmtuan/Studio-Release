@@ -1,5 +1,22 @@
 # Changelog
 
+## v0.1.2 — 2026-12-21
+
+- Edit Video: lấy video từ kênh YouTube; hiện phiên bản
+  - Nguồn video mới "Kênh YouTube": mỗi kênh gắn một thư mục, sửa được link.
+    Mỗi lần bấm, mỗi kênh tải 1 video chưa từng tải rồi edit theo thiết lập chung.
+  - Chọn video: mới nhất, cũ nhất, phổ biến, ngẫu nhiên. Lịch sử theo từng kênh,
+    video đã có trong thư mục được nhận luôn, chặn thêm kênh trùng.
+  - Tùy chọn xóa video gốc sau khi edit xong.
+  - Danh sách kênh gọn mỗi kênh một dòng, có lọc và chọn tất cả.
+  - Hiện phiên bản ở thanh bên.
+- Khớp chữ, khung hình và bố cục với tool gốc
+  - Sub nhảy: kiểu nghiêng, nhịp gõ chữ, tốc độ nảy theo tốc độ video, chia thời gian giữa các cụm.
+  - Nền mờ và cách cắt khung giống từng điểm ảnh.
+  - Auto-Short, Video Dài → Ngắn, Edit Video Short: viết lại phần chữ (cỡ, vị trí, ngắt cụm, hook, tiêu đề).
+  - Edit Video Short: ba bố cục theo số đo gốc, nền sóng âm mới, hook dự phòng từ câu nói đầu tiên.
+  - Video Dài → Ngắn: hook có cả khi giữ giọng gốc; chế độ khung chỉ hiện khi bật thanh tiêu đề.
+
 ## v0.1.1 — 2026-12-17
 
 - Logo mới cho ứng dụng.
