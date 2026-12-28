@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.1.4 — 2026-12-28
+
+- Video Mixer: đổi tên từ Trộn Đoạn, khớp cách chọn đoạn với script gốc; 0.1.4
+  - Trang "Trộn Đoạn" đổi tên thành "Video Mixer"; thiết lập đã lưu vẫn dùng được.
+  - Dò chuyển cảnh ở cỡ hình gốc nên điểm cắt sát với script hơn.
+  - Độ dài mỗi video chọn theo giây chẵn; hai cách ghép lệch như nhau thì lấy cách ngắn hơn.
+  - Video không có tiếng: bỏ phần lẻ dưới một giây ở cuối khi tính chỗ cắt đều.
+
 ## v0.1.3 — 2026-12-28
 
 - Trộn Đoạn: cắt video dài, xáo trộn thành nhiều video ngắn; 0.1.3
