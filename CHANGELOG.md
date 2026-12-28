@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.1.3 — 2026-12-28
+
+- Trộn Đoạn: cắt video dài, xáo trộn thành nhiều video ngắn; 0.1.3
+  - Trang mới "Trộn Đoạn": cắt video ở chỗ im lặng (thiếu thì thêm chỗ chuyển cảnh)
+    thành các đoạn 5-20 giây, xáo trộn rồi ghép thành 1-10 video dài 1-2 phút.
+  - Mỗi nhóm chỉ dùng các đoạn trong phần của mình, không lặp lại đoạn nào.
+  - Kết quả nằm cạnh video gốc trong thư mục _mix, mỗi lần chạy một thư mục mới.
+
 ## v0.1.2 — 2026-12-21
 
 - Edit Video: lấy video từ kênh YouTube; hiện phiên bản
