@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.1.5 — 2026-12-30
+
+- Trộn Clip thay Video Mixer: thêm cách cắt đều 8-10 giây, chia 1-20 phần; 0.1.5
+  - Trang "Video Mixer" được thay bằng "Trộn Clip": chia video dài thành 1-20 phần,
+    cắt mỗi phần thành clip ngắn, xáo trộn rồi ghép thành một video 1-2 phút.
+  - Chọn cách cắt: cắt đều 8-10 giây (mặc định), hoặc dò chỗ im lặng / chuyển cảnh
+    như trước (đoạn 5-20 giây).
+  - Cắt đều luôn ra đúng độ dài đã chọn, miễn là mỗi phần đủ dài.
+  - Thiết lập đã lưu vẫn dùng được.
+
 ## v0.1.4 — 2026-12-28
 
 - Video Mixer: đổi tên từ Trộn Đoạn, khớp cách chọn đoạn với script gốc; 0.1.4
