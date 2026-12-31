@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.6 — 2026-12-31
+
+- Trộn Clip: trộn xong tự chuyển sang Edit Video và render; 0.1.6
+  - Trang Trộn Clip có công tắc "Xong thì chuyển sang Edit Video và render", bật sẵn.
+  - Dùng thiết lập ở trang Edit Video lúc bấm trộn; thiết lập còn thiếu thì báo ngay.
+  - Tiêu đề lấy tên video gốc và đánh số phần theo thứ tự; bản trộn vẫn được giữ lại.
+
 ## v0.1.5 — 2026-12-30
 
 - Trộn Clip thay Video Mixer: thêm cách cắt đều 8-10 giây, chia 1-20 phần; 0.1.5
